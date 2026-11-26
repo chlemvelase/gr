@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Golden Roots Investments: civil construction and general building works in Siteki, Eswatini. Imphandze Yegolide.">
+<meta name="theme-color" content="#FFC400">
+<title>Golden Roots Investments | Imphandze Yegolide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Archivo+Narrow:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FFC400;--k:#000;--w:#fff;--max:1240px;--f:"Archivo",Arial,Helvetica,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);color:var(--k);background:var(--w);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;background:var(--y);color:var(--k);font-weight:800;border:2px solid var(--y);cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:var(--k);color:var(--y);border-color:var(--k);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--w);border-color:var(--w)}
+.btn.ghost:hover{background:var(--w);color:var(--k)}
+.btn.dark{background:var(--k);color:var(--w);border-color:var(--k)}
+.btn.dark:hover{background:var(--y);color:var(--k);border-color:var(--k)}
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s}
+header.solid{background:var(--k);border-bottom:3px solid var(--y)}
+.nav{height:84px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;color:var(--w)}
+.mark{width:46px;height:46px;background:var(--y);color:var(--k);display:grid;place-items:center;font-weight:900;font-size:1.15rem;letter-spacing:-.04em;transition:transform .3s}
+.brand:hover .mark{transform:rotate(-6deg) scale(1.05)}
+.brand b{font-weight:900;font-stretch:80%;letter-spacing:.02em;line-height:1;font-size:1.1rem;display:block}
+.brand small{display:block;font-size:.7rem;color:var(--y);margin-top:4px;font-weight:700}
+.links{display:flex;align-items:center;gap:30px;color:var(--w);font-weight:600;font-size:.95rem}
+.links a:not(.btn){position:relative}
+.links a:not(.btn)::after{content:'';position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--y);transition:width .3s}
+.links a:not(.btn):hover::after{width:100%}
+.links .btn{padding:12px 20px}
+.burger{display:none;width:46px;height:46px;border:0;background:var(--y);font-size:1.4rem;font-weight:900;cursor:pointer;transition:background .2s,transform .2s}
+.burger:active{background:var(--w);transform:scale(.95)}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;background:var(--k);color:var(--w);display:flex;align-items:flex-end;overflow:hidden}
+.hero video,.hero .fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fallback{background:
+  linear-gradient(rgba(255,196,0,.10) 1px,transparent 1px) 0 0/64px 64px,
+  linear-gradient(90deg,rgba(255,196,0,.10) 1px,transparent 1px) 0 0/64px 64px,
+  radial-gradient(circle at 75% 30%,rgba(255,196,0,.28),transparent 45%),var(--k)}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.65) 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.88) 100%)}
+.hero-in{position:relative;z-index:2;padding:150px 0 90px;width:100%}
+.hero h1{font-size:clamp(3.4rem,11vw,10rem);line-height:.88;font-weight:900;font-stretch:75%;letter-spacing:-.03em;max-width:12ch;animation:heroIn .9s cubic-bezier(.22,1,.36,1) both}
+@keyframes heroIn{from{opacity:0;transform:translateY(40px) skewY(2deg)}to{opacity:1;transform:none}}
+.hero h1 em{font-style:normal;color:var(--y)}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:44px;flex-wrap:wrap;animation:heroIn .9s .15s cubic-bezier(.22,1,.36,1) both}
+.hero p{max-width:520px;font-size:1.15rem;color:var(--w);opacity:.9;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.bar{position:absolute;left:0;right:0;bottom:0;height:12px;z-index:3;background:repeating-linear-gradient(-45deg,var(--y) 0 22px,var(--k) 22px 44px);animation:barSlide 20s linear infinite}
+@keyframes barSlide{to{background-position:200px 0}}
+
+/* Sections */
+section{padding:120px 0}
+h2{font-size:clamp(2.4rem,5.5vw,4.6rem);line-height:.98;font-weight:900;font-stretch:78%;letter-spacing:-.025em;max-width:16ch}
+.lead{font-size:1.1rem;max-width:560px;margin-top:22px}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.about-art{background:var(--y);aspect-ratio:4/5;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:32px;transition:transform .4s}
+.about-art:hover{transform:scale(1.02)}
+.about-art:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 79px,rgba(0,0,0,.14) 79px 81px),repeating-linear-gradient(0deg,transparent 0 79px,rgba(0,0,0,.14) 79px 81px);z-index:1;pointer-events:none}
+.about-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 0 0 100%);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+.about-art.in img{clip-path:inset(0)}
+.about-art div{position:relative;z-index:2;background:var(--k);color:var(--w);padding:26px 28px}
+.about-art strong{display:block;font-size:3rem;line-height:1;color:var(--y);font-weight:900;font-stretch:75%}
+.about ul{list-style:none;padding:0;margin:28px 0 36px;display:grid;gap:0}
+.about li{padding:14px 0;border-top:2px solid var(--k);font-weight:700;transition:padding-left .25s}
+.about li:hover{padding-left:8px}
+.about li:last-child{border-bottom:2px solid var(--k)}
+.dark-sec{background:var(--k);color:var(--w)}
+.dark-sec h2 em{font-style:normal;color:var(--y)}
+
+/* Tape marquee */
+@keyframes stripeMove{from{background-position:0 0}to{background-position:-62px 0}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tape{background:var(--k);overflow:hidden;position:relative}
+.stripe{height:12px;background:repeating-linear-gradient(-45deg,var(--y) 0 22px,var(--k) 22px 44px);background-size:62px 62px;animation:stripeMove .9s linear infinite}
+.track{display:flex;width:max-content;align-items:center;gap:30px;padding:16px 0;animation:marquee 27s linear infinite;color:var(--y);font-weight:900;font-stretch:75%;font-size:clamp(1rem,2vw,1.5rem);text-transform:uppercase;white-space:nowrap}
+.track i{width:11px;height:11px;background:var(--w);transform:rotate(45deg);flex:none}
+.tape:hover .track{animation-play-state:paused}
+
+/* Services */
+.svc{margin-top:64px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #333;border-left:1px solid #333}
+.svc article{padding:0;border-right:1px solid #333;border-bottom:1px solid #333;transition:background .25s,color .25s,transform .3s;display:flex;flex-direction:column;overflow:hidden;background:#090909}
+.svc article:hover{background:#111;color:var(--w);transform:translateY(-4px)}
+.ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:#252525}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s;filter:saturate(.88)}
+.svc article:hover .ph img{transform:scale(1.07);filter:saturate(1.08)}
+.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.36),transparent 58%);pointer-events:none}
+.ph:before{content:"";position:absolute;z-index:1;left:0;bottom:0;height:5px;width:0;background:var(--y);transition:width .45s}
+.svc article:hover .ph:before{width:100%}
+.cb{padding:28px 30px 34px;border-top:4px solid var(--y);flex:1}
+.svc h3{font-size:1.35rem;font-weight:800;font-stretch:85%;margin-bottom:10px}
+.svc p{opacity:.8;font-size:.97rem}
+.svc .service-link{display:inline-flex;gap:8px;align-items:center;margin-top:18px;color:var(--y);font-weight:800;font-size:.85rem}
+.svc .service-link span{transition:transform .2s}
+.svc .service-link:hover span{transform:translateX(5px)}
+.svc article.civil-card{border:2px solid var(--y);position:relative}
+.civil-card .ph{aspect-ratio:16/11}
+.civil-card .cb{background:#171300}
+.civil-card .cb:before{content:"CORE CAPABILITY";display:inline-block;color:var(--k);background:var(--y);font-size:.68rem;letter-spacing:.12em;font-weight:900;padding:5px 9px;margin-bottom:13px}
+
+/* Process */
+#process{background:var(--y)}
+.steps{margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.step{padding:0 28px 0 0;position:relative}
+.step:before{content:"";display:block;height:8px;background:var(--k);margin-bottom:26px;transform-origin:left;transform:scaleX(0);transition:transform .9s cubic-bezier(.7,0,.2,1)}
+.steps.in .step:before{transform:scaleX(1)}
+.step:nth-child(2):before{transition-delay:.15s}.step:nth-child(3):before{transition-delay:.3s}.step:nth-child(4):before{transition-delay:.45s}
+.step span{font-weight:900;font-size:3.4rem;font-stretch:70%;line-height:1;display:block;margin-bottom:10px;transition:transform .3s}
+.step:hover span{transform:translateX(8px)}
+.step h3{font-size:1.25rem;margin-bottom:6px}
+.step p{font-size:.95rem}
+
+/* Portfolio */
+.work{margin-top:56px;display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.tile{min-height:340px;background:var(--k);color:var(--w);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:28px;grid-column:span 4;background-size:cover;background-position:center;isolation:isolate;transition:transform .35s}
+.tile:nth-child(1){grid-column:span 7;min-height:390px}.tile:nth-child(2){grid-column:span 5}
+.tile:nth-child(3){grid-column:span 5}.tile:nth-child(4){grid-column:span 7}
+.tile:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.9),rgba(0,0,0,.02) 80%)}
+.tile:hover{transform:translateY(-6px)}
+.tile div{position:relative}
+.tile small{font-weight:800;color:var(--y);text-transform:uppercase;letter-spacing:.12em}
+.tile h3{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;font-stretch:80%;line-height:1}
+
+/* Civil feature */
+.civil{position:relative;background:var(--k);color:var(--w);padding:150px 0;overflow:hidden}
+.civil>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.52;animation:slowDrift 18s ease-in-out infinite alternate}
+@keyframes slowDrift{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+.civil:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.48))}
+.civil .wrap{position:relative;z-index:2}
+.civil h2{max-width:11ch;font-size:clamp(3rem,8vw,7rem)}
+.civil .btn{margin-top:30px}
+
+/* CTA / contact / footer */
+.cta{background:var(--y);padding:90px 0}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{max-width:14ch}
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+.rows{margin-top:36px;display:grid;gap:22px}
+.rows small{display:block;font-size:.8rem;font-weight:700;opacity:.65}
+.rows strong{font-size:1.1rem}
+.rows a{transition:background .2s,padding .2s;padding:2px 4px;margin:-2px -4px;display:inline-block}
+.rows a:hover{background:var(--y);padding-left:8px}
+form{background:var(--k);color:var(--w);padding:40px;position:relative;overflow:hidden}
+form:before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--y)}
+form h3{font-size:1.6rem;font-stretch:85%;margin-bottom:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-weight:700;font-size:.85rem;margin-bottom:6px}
+input,textarea{width:100%;background:var(--w);color:var(--k);border:2px solid var(--w);padding:14px;margin-bottom:18px;transition:border-color .2s,transform .2s}
+input:focus,textarea:focus{border-color:var(--y);outline:none;transform:translateY(-1px)}
+textarea{min-height:130px;resize:vertical}
+.fhint{font-size:.8rem;opacity:.7;margin-top:12px}
+footer{background:var(--k);color:var(--w);padding:34px 0;border-top:3px solid var(--y)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:.88rem}
+.foot b{color:var(--y)}
+.wa{position:fixed;right:22px;bottom:26px;z-index:40;width:58px;height:58px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font-weight:900;box-shadow:0 0 0 3px var(--k);animation:pulse 2.4s infinite;transition:transform .25s,background .25s,color .25s}
+@keyframes pulse{0%{box-shadow:0 0 0 3px var(--k),0 0 0 3px rgba(255,196,0,.7)}100%{box-shadow:0 0 0 3px var(--k),0 0 0 22px rgba(255,196,0,0)}}
+.wa:hover{background:var(--k);color:var(--y);box-shadow:0 0 0 3px var(--y);transform:scale(1.08)}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.wipe{position:relative;overflow:hidden;width:fit-content;max-width:100%}
+.wipe.rv{opacity:1;transform:none}
+.wipe:after{content:"";position:absolute;inset:0;background:var(--y);transform:translateX(0)}
+.wipe.in:after{animation:wipeOut .85s cubic-bezier(.7,0,.2,1) .05s forwards}
+@keyframes wipeOut{to{transform:translateX(-101%)}}
+.dark-sec .wipe:after{background:var(--y)}
+#process .wipe:after{background:var(--k)}
+.civil .wipe:after{background:var(--y)}
+
+@media(max-width:900px){
+ .links{display:none;position:absolute;top:84px;left:0;right:0;background:var(--k);flex-direction:column;align-items:stretch;padding:24px;border-bottom:3px solid var(--y)}
+ .links.open{display:flex}.burger{display:block}
+ header{background:var(--k)}
+ .about,.contact{grid-template-columns:1fr;gap:48px}
+ .about-art{aspect-ratio:16/10}
+ .svc{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr 1fr;row-gap:40px}
+ section{padding:84px 0}
+ .tile:nth-child(n){grid-column:span 6;min-height:280px}
+}
+@media(max-width:600px){
+ .wrap{width:calc(100% - 32px)}
+ .svc,.steps,.two{grid-template-columns:1fr}
+ .tile,.tile:nth-child(n){grid-column:span 12;min-height:240px}
+ .hero-btns .btn{width:100%;justify-content:center}
+ form{padding:24px}
+ .track{font-size:1.05rem;gap:20px}
+ .civil{padding:100px 0}
+ .cb{padding:22px}
+ .step{padding-right:0}
+ .hero h1{font-size:clamp(2.8rem,12vw,4rem)}
+ .hero p{font-size:1rem}
+ .bar{height:8px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .rv{opacity:1;transform:none;transition:none}
+ .hero video{display:none}
+ .wipe:after{display:none}
+ .track,.stripe,.bar,.civil>img,.wa{animation:none}
+ .ph img,.about-art img{transition:none;clip-path:none}
+ .step:before{transform:scaleX(1);transition:none}
+ .hero h1,.hero-row{animation:none}
+}
+</style>
+</head>
+<body>
+<header id="top">
+ <div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Golden Roots Investments home"><span class="mark">GR</span><span><b>GOLDEN ROOTS</b><small>Investments</small></span></a>
+  <nav class="links" id="links" aria-label="Main">
+   <a href="#about">About</a><a href="#services">Services</a><a href="#process">How we work</a><a href="#projects">Our work</a><a href="#contact">Contact</a>
+   <a class="btn" href="#contact">Request a quote</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-controls="links" aria-expanded="false">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home" style="padding:0">
+ <div class="fallback" aria-hidden="true"></div>
+ <video id="hv" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+  <source src="https://videos.pexels.com/video-files/7702754/7702754-hd_1920_1080_30fps.mp4" type="video/mp4">
+  <source src="hero.webm" type="video/webm">
+  <source src="hero.mp4" type="video/mp4">
+ </video>
+ <div class="wrap hero-in">
+  <h1>Built on <em>strong</em> foundations.</h1>
+  <div class="hero-row">
+   <p>Golden Roots Investments delivers civil construction and general building works from Siteki, Eswatini. Imphandze Yegolide.</p>
+   <div class="hero-btns"><a class="btn" href="#contact">Discuss your project</a><a class="btn ghost" href="#services">See our services</a></div>
+  </div>
+ </div>
+ <div class="bar"></div>
+</section>
+
+<section id="about">
+ <div class="wrap about">
+  <div class="about-art rv"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=85" alt="Architectural construction and building work" loading="lazy"><div><strong>Imphandze<br>Yegolide</strong>Siteki, Eswatini</div></div>
+  <div class="rv">
+   <h2>Strong foundations. Lasting value.</h2>
+   <p class="lead">Golden Roots Investments is a Siteki-based construction business for clients who need dependable building and civil construction services. We take the time to understand each project, keep communication clear, and work toward quality from the ground up.</p>
+   <ul><li>Practical, project-focused solutions</li><li>Clear communication from brief to handover</li><li>Commitment to dependable workmanship</li></ul>
+   <a class="btn dark" href="#contact">Get in touch</a>
+  </div>
+ </div>
+</section>
+
+<div class="tape" aria-hidden="true"><div class="stripe"></div><div class="track"><span>Civil works</span><i></i><span>Building construction</span><i></i><span>Renovations</span><i></i><span>Imphandze Yegolide</span><i></i><span>Civil works</span><i></i><span>Building construction</span><i></i><span>Renovations</span><i></i><span>Imphandze Yegolide</span><i></i><span>Civil works</span><i></i><span>Building construction</span><i></i><span>Renovations</span><i></i><span>Imphandze Yegolide</span><i></i><span>Civil works</span><i></i><span>Building construction</span><i></i><span>Renovations</span><i></i><span>Imphandze Yegolide</span><i></i></div><div class="stripe"></div></div>
+
+<section class="dark-sec" id="services">
+ <div class="wrap">
+  <h2 class="rv wipe">Construction from the <em>ground up.</em></h2>
+  <p class="lead rv">From the first groundwork to the finishing details, we help turn plans into places people can live, work and thrive. Explore our services and tell us what you want to build.</p>
+  <div class="svc">
+   <article class="rv"><div class="ph"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=85" alt="Construction workers carrying out general building works" loading="lazy"></div><div class="cb"><h3>General building works</h3><p>Building work planned around the needs and intended use of each project, with attention to the details that make a space work.</p><a class="service-link" href="#contact">Discuss this service <span>↗</span></a></div></article>
+   <article class="rv"><div class="ph"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85" alt="Modern commercial building construction" loading="lazy"></div><div class="cb"><h3>Building construction</h3><p>Construction for residential, commercial and other building requirements, shaped around your vision and project needs.</p><a class="service-link" href="#contact">Discuss this service <span>↗</span></a></div></article>
+   <article class="rv civil-card"><div class="ph"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85" alt="Civil engineering infrastructure and earthworks" loading="lazy"></div><div class="cb"><h3>Civil construction</h3><p>Practical civil works and infrastructure-related project support. We help lay the groundwork for stronger, better-connected spaces.</p><a class="service-link" href="#contact">Discuss civil works <span>↗</span></a></div></article>
+   <article class="rv"><div class="ph"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Renovation and improvement work" loading="lazy"></div><div class="cb"><h3>Renovations and improvements</h3><p>Upgrades, repairs and improvement work for existing spaces, helping make buildings more useful, welcoming and functional.</p><a class="service-link" href="#contact">Discuss this service <span>↗</span></a></div></article>
+   <article class="rv"><div class="ph"><img src="https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&w=1000&q=85" alt="Architectural plans and project coordination" loading="lazy"></div><div class="cb"><h3>Project coordination</h3><p>Organised communication that keeps project requirements, priorities and next steps clear from the first discussion.</p><a class="service-link" href="#contact">Discuss this service <span>↗</span></a></div></article>
+   <article class="rv"><div class="ph"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=85" alt="Project team discussing requirements and next steps" loading="lazy"></div><div class="cb"><h3>Project enquiries</h3><p>Have a site, an idea or a project in mind? Talk to the team about your requirements and the next steps.</p><a class="service-link" href="#contact">Start an enquiry <span>↗</span></a></div></article>
+  </div>
+ </div>
+</section>
+
+<div class="tape" aria-hidden="true"><div class="stripe"></div><div class="track"><span>Built with purpose</span><i></i><span>Strong foundations</span><i></i><span>Quality workmanship</span><i></i><span>Imphandze Yegolide</span><i></i><span>Built with purpose</span><i></i><span>Strong foundations</span><i></i><span>Quality workmanship</span><i></i><span>Imphandze Yegolide</span><i></i><span>Built with purpose</span><i></i><span>Strong foundations</span><i></i><span>Quality workmanship</span><i></i><span>Imphandze Yegolide</span><i></i><span>Built with purpose</span><i></i><span>Strong foundations</span><i></i><span>Quality workmanship</span><i></i><span>Imphandze Yegolide</span><i></i></div><div class="stripe"></div></div>
+
+<section id="process">
+ <div class="wrap">
+  <h2 class="rv wipe">From first call to finished civil works.</h2>
+  <p class="lead rv">A clear process helps every project move forward with confidence. We keep you informed at each stage.</p>
+  <div class="steps rv">
+   <div class="step"><span>1</span><h3>Understand the brief</h3><p>We learn your requirements, site needs and objectives.</p></div>
+   <div class="step"><span>2</span><h3>Plan the work</h3><p>Clear expectations and a shared understanding of the project.</p></div>
+   <div class="step"><span>3</span><h3>Build with care</h3><p>Dependable workmanship and steady communication on site.</p></div>
+   <div class="step"><span>4</span><h3>Handover</h3><p>A completed project reviewed against the agreed brief.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="tape" aria-hidden="true"><div class="stripe"></div><div class="track"><span>Civil works</span><i></i><span>Building construction</span><i></i><span>Renovations</span><i></i><span>Imphandze Yegolide</span><i></i><span>Civil works</span><i></i><span>Building construction</span><i></i><span>Renovations</span><i></i><span>Imphandze Yegolide</span><i></i><span>Civil works</span><i></i><span>Building construction</span><i></i><span>Renovations</span><i></i><span>Imphandze Yegolide</span><i></i><span>Civil works</span><i></i><span>Building construction</span><i></i><span>Renovations</span><i></i><span>Imphandze Yegolide</span><i></i></div><div class="stripe"></div></div>
+
+<section class="dark-sec" id="projects">
+ <div class="wrap">
+  <h2 class="rv wipe">Work that speaks for itself.</h2>
+  <p class="lead rv">Every project begins with an idea. Explore the kinds of building and civil works we can help bring to life.</p>
+  <div class="work">
+   <article class="tile rv" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=85')"><div><small>Building construction</small><h3>Building projects</h3></div></article>
+   <article class="tile rv" style="background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85')"><div><small>Infrastructure</small><h3>Civil works</h3></div></article>
+   <article class="tile rv" style="background-image:url('https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&w=1000&q=85')"><div><small>Renew and improve</small><h3>Renovations</h3></div></article>
+   <article class="tile rv" style="background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85')"><div><small>Spaces for business</small><h3>Commercial spaces</h3></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="civil">
+ <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85" alt="" loading="lazy">
+ <div class="wrap">
+  <h2 class="rv wipe">Make your project stand.</h2>
+  <p class="lead rv">Practical civil works and building construction, planned around your site and delivered with care. Tell us what you want to build.</p>
+  <a class="btn rv" href="#contact">Build with Golden Roots</a>
+ </div>
+</section>
+
+<div class="cta"><div class="wrap"><h2>Have a project in mind?</h2><a class="btn dark" href="#contact">Start a conversation</a></div></div>
+
+<section id="contact">
+ <div class="wrap contact">
+  <div class="rv">
+   <h2>Let's talk about what you're building.</h2>
+   <div class="rows">
+    <div><small>Location</small><strong>Building Office No. 2, Siteki, Eswatini</strong></div>
+    <div><small>Phone</small><strong><a href="tel:+26812345678">+268 1234 5678</a></strong></div>
+    <div><small>Email</small><strong><a href="mailto:info@goldenroots.com">info@goldenroots.com</a></strong></div>
+    <div><small>WhatsApp</small><strong><a href="https://wa.me/26812345678" target="_blank" rel="noopener">+268 1234 5678</a></strong></div>
+   </div>
+  </div>
+  <form id="enq" class="rv">
+   <h3>Send an enquiry</h3>
+   <div class="two"><div><label for="n">Your name</label><input id="n" name="name" required></div><div><label for="p">Phone number</label><input id="p" name="phone" required placeholder="+268"></div></div>
+   <label for="e">Email address</label><input id="e" name="email" type="email">
+   <label for="m">Tell us about your project</label><textarea id="m" name="message" required></textarea>
+   <button class="btn" type="submit">Send enquiry</button>
+   <p class="fhint">This opens your email app with the enquiry ready to send.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><a class="brand" href="#home"><span class="mark">GR</span><span><b>GOLDEN ROOTS</b><small>Investments</small></span></a><span><b>Imphandze Yegolide</b> &nbsp;Siteki, Eswatini</span><span>© <span id="yr"></span> Golden Roots Investments</span></div></footer>
+<a class="wa" href="https://wa.me/26812345678" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WA</a>
+
+<script>
+const h=document.getElementById('top'),b=document.getElementById('burger'),l=document.getElementById('links');
+addEventListener('scroll',()=>h.classList.toggle('solid',scrollY>60),{passive:true});
+b.onclick=()=>{const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'×':'☰'};
+l.querySelectorAll('a').forEach(a=>a.onclick=()=>{l.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='☰'});
+document.getElementById('yr').textContent=new Date().getFullYear();
+const v=document.getElementById('hv');v.addEventListener('error',()=>{v.style.display='none'},true);
+v.play().catch(()=>{});
+document.addEventListener('touchstart',()=>{if(v.paused)v.play().catch(()=>{})},{once:true,passive:true});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if('IntersectionObserver' in window && !reduce){
+ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12,rootMargin:'0px 0px -25px 0px'});
+ document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+}else{document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'))}
+document.getElementById('enq').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+ location.href='mailto:info@goldenroots.com?subject='+encodeURIComponent('Project enquiry - Golden Roots Investments')+'&body='+encodeURIComponent('Name: '+f.get('name')+'\nPhone: '+f.get('phone')+'\nEmail: '+(f.get('email')||'Not provided')+'\n\nProject details:\n'+f.get('message'))});
+</script>
+</body>
+</html>
